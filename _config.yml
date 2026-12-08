@@ -1,0 +1,10 @@
+# Site settings. Change the text after the colon, keep the quotes.
+theme: jekyll-theme-minimal
+title: "Saravanan Raju"
+description: "Data Analyst · ML / AI Engineer. MS Computer Science, The University of Alabama."
+
+# To add a photo: put it in assets/img/ and uncomment the next line
+# logo: /assets/img/profile.jpg
+
+exclude:
+  - README.md
