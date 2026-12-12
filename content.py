@@ -53,6 +53,27 @@ PROJECTS = [
         },
     },
     {
+        "title": "Road Damage Detector: Do NYC Pothole Complaints Match the Streets?",
+        "category": "ML / AI",
+        "summary": "A computer vision model that finds cracks and potholes in street photos, "
+                   "run across New York to see whether 311 pothole complaints follow real damage.",
+        "points": [
+            "Fine-tuned YOLO11 on 38k road photos (RDD2022) to detect 4 damage types: "
+            "**mAP50 0.588**, 46 ms per photo on CPU via ONNX.",
+            "Checked it on real NYC street photos against a pass mark set in advance. "
+            "Retrained with NYC no-damage photos, raising precision from **30% to 65%**.",
+            "Scored 25,000 street photos across 142 ZIP areas and compared damage with 311 complaints "
+            "per km of street: no detectable link, with the test's limits reported.",
+            "Streamlit app: upload a road photo, or explore the NYC damage map.",
+        ],
+        "tools": ["Python", "PyTorch", "YOLO11", "ONNX Runtime", "pandas", "Streamlit", "Plotly"],
+        "image": "assets/img/road_damage_vs_complaints.png",
+        "links": {
+            "Live app": "https://nyc-road-damage.streamlit.app/",
+            "Code": "https://github.com/Sarlike/road-damage-detector",
+        },
+    },
+    {
         "title": "SAR and Optical Satellite Image Enhancement",
         "category": "ML / AI",
         "summary": "Research at The University of Alabama.",
