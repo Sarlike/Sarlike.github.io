@@ -74,6 +74,28 @@ PROJECTS = [
         },
     },
     {
+        "title": "311 Smart Intake: Describe a Problem, Get the Right 311 Request",
+        "category": "ML / AI",
+        "summary": "A resident describes a NYC problem in their own words. The app picks the right "
+                   "311 category out of 584, estimates how long the fix will take and drafts the report.",
+        "points": [
+            "LLM triage over an embedding shortlist: **94%** right category on the first try "
+            "on a 213-case test set, against **61%** for a TF-IDF baseline.",
+            "Asks one follow-up question when the description is ambiguous, and flags requests "
+            "that 311 does not handle (90% recall) instead of forcing a category.",
+            "LightGBM quantile model on 7.4M past requests gives a fix-time range, "
+            "with a history fallback for rare or renamed categories.",
+            "Gemini with a Groq fallback, a fact check for invented details, the road-damage "
+            "detector for photos, and 118 tests in CI.",
+        ],
+        "tools": ["Python", "LLMs", "fastembed", "LightGBM", "DuckDB", "Streamlit", "pytest"],
+        "image": "assets/img/smart_intake.jpg",
+        "links": {
+            "Live app": "https://appapppy-dsvbhvtyuvabaeejilfmql.streamlit.app/",
+            "Code": "https://github.com/Sarlike/311-smart-intake",
+        },
+    },
+    {
         "title": "SAR and Optical Satellite Image Enhancement",
         "category": "ML / AI",
         "summary": "Research at The University of Alabama.",
